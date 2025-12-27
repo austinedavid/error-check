@@ -14,9 +14,33 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #ffffff;
+    --foreground: #0e0e0e;
   }
+}
+
+.nav-container {
+  width: 100%;
+  padding: 10px;
+  background-color: green;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-link {
+  display: flex;
+  gap: 10px;
+}
+
+.flexed {
+  display: flex;
+}
+.gaps-10 {
+  gap: 10px;
+}
+.gaps-20 {
+  gap: 20px;
 }
 
 body {
